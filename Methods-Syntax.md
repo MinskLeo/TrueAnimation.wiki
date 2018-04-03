@@ -68,7 +68,7 @@ let variable_name = new TrueAnimation(document.querySelector('.square'), ["heigh
 ```
 ## **init()**
 1. ### Description
-This method generally needs for binding CSS transition property. Method takes result of calculations that happend in constructor(element,animations,options) method. 
+This method needs for **ONLY MAKING** CSS transition property string! Method takes result of calculations that happend in `constructor(element,animations,options)` method. 
 
 `init()` also saves your current transition property values.
 
