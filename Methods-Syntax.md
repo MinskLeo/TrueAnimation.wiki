@@ -1,4 +1,3 @@
-# Methods Syntax
 This block will consider the syntax of the library methods, description of this methods, their behavior, as well as each of the obtained parameters.
 
 ## **constructor(element, animations,options)**
